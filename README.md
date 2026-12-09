@@ -50,7 +50,7 @@ Me apasiona aprender nuevas tecnologías, desarrollar soluciones informáticas y
 
 ### 🧩 Frameworks y tecnologías
 
-<img src="https://skillicons.dev/icons?i=spring,flutter,dart,django,angular,ts,tensorflow,azure&theme=dark" alt="Spring Boot, Flutter, Dart, Django, Angular, TypeScript, TensorFlow y Azure"/>
+<img src="https://skillicons.dev/icons?i=spring,django,angular,ts,azure&theme=dark" alt="Spring Boot, Django, Angular, TypeScript y Azure"/>
 
 ### 🗄️ Bases de datos
 
